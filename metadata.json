@@ -1,0 +1,6 @@
+{
+  "name": "MotionCraft Studio",
+  "description": "Precision video motion smoothing, quality enhancement, editable SVG layering, and downloadable high-FPS mastering studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
